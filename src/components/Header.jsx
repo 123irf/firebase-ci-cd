@@ -13,6 +13,12 @@ export default function Header() {
   return (
     <header className="mx-auto my-2 flex items-center h-22 justify-between px-2 xl:w-5/6">
       <h2 className="text-2xl font-bold xl:text-3xl">MegaStore</h2>
+      <div className="hidden gap-4 text-lg xl:flex">
+        <h3>Home</h3>
+        <h3>Products</h3>
+        <h3>Contact</h3>
+        <h3>About</h3>
+      </div>
 
       <div>
         {totalItems > 0 && (
